@@ -1,82 +1,75 @@
-
-# SWYNEX Technologies - Analyze Sales and Margins
+# SWYNEX – Analyze Sales and Margins
 
 ## Project Overview
-This project analyzes retail sales transactions from January to May 2026.
-It evaluates net sales, gross profit, gross margin, and return rates
-across months, product categories, and regions.
+This project was completed as part of the SWYNEX Technologies Data Analyst Internship – Task 2.
 
-## Objectives
-- Calculate net sales and gross profit.
-- Analyze monthly business performance.
-- Compare category-wise and regional profitability.
-- Identify return-rate patterns.
-- Validate calculations and data quality.
+The objective is to analyze retail sales transactions, calculate key profitability metrics, and identify business trends across months, product categories, and regions.
 
-## Tools and Technologies
+## Tools & Technologies
 - Python
-- Jupyter Notebook
 - Pandas
 - NumPy
-- Excel
-- OpenPyXL
+- Jupyter Notebook
+- Microsoft Excel
 
-## Project Workflow
-1. Loaded the cleaned Task 1 transaction dataset.
-2. Checked records, columns, data types, and missing values.
-3. Converted transaction dates and created monthly groups.
-4. Standardized category and region names.
-5. Calculated net sales, cost, gross profit, and margin.
-6. Prepared monthly, category, regional, and combined summaries.
-7. Reconciled summary totals with overall KPIs.
-8. Executed three validation test cases.
-9. Exported the analysis workbook and findings report.
+## Project Objectives
+- Calculate Net Sales and Gross Profit.
+- Analyze monthly sales and profitability.
+- Compare performance across product categories.
+- Evaluate regional sales performance.
+- Calculate Gross Margin and Return Rate.
+- Validate data quality and business calculations.
 
-## KPI Definitions
+## Key Business Metrics
 
-Net Sales = Quantity x Unit Price for non-returned transactions.
+| KPI | Result |
+|---|---:|
+| Total Transactions | 483 |
+| Returned Transactions | 39 |
+| Net Sales | 699,180.00 |
+| Total Cost | 454,517.12 |
+| Gross Profit | 244,662.88 |
+| Gross Margin | 34.99% |
+| Return Rate | 8.07% |
 
-Total Cost = Quantity x Unit Cost for non-returned transactions.
+## Key Findings
+- March recorded the highest monthly net sales.
+- May generated the highest monthly gross profit.
+- Home category achieved the highest category-level gross profit.
+- Electronics had the highest category return rate.
+- West recorded the highest regional net sales.
+- North achieved the highest regional gross margin.
 
-Gross Profit = Net Sales - Total Cost.
-
-Gross Margin % = (Gross Profit / Net Sales) x 100.
-
-Return Rate % = (Returned Transactions / All Valid Transactions) x 100.
-
-## Assumptions
-- The cleaned Task 1 dataset is used as the analysis input.
-- Returned transactions are excluded from sales and cost calculations.
-- Returned transactions remain included in the return-rate denominator.
-- Returned transactions have no gross margin percentage because net sales are zero.
-- Category and region labels are standardized before grouping.
-- The analysis covers January to May 2026.
+## Project Structure
+- `Input/` – Raw and cleaned datasets and data dictionary.
+- `Output/` – Excel analysis workbook and validation results.
+- `Validation/` – Validation evidence and results.
+- `Evidence/` – Project screenshots.
+- `Documentation/` – README and business findings report.
+- `Notebook/` – Jupyter Notebook containing the analysis.
 
 ## Validation
-Three test cases were completed:
-- T01: Normal input - PASS
-- T02: Missing or empty input - PASS
-- T03: Constraint violation - PASS
+Three test cases were performed:
+- T01 – Normal input validation.
+- T02 – Empty input validation.
+- T03 – Constraint violation validation.
 
-All five summary levels reconciled with overall net sales and gross profit.
+All three test cases passed.
 
-## Limitations
-- The analysis uses a simulated retail practice dataset.
-- The dataset covers only five months.
-- No customer-level or product-level root-cause analysis was performed.
-- Findings describe the available data and do not establish causal relationships.
+## Business Recommendations
+- Investigate the higher return rate in Electronics.
+- Monitor South region returns.
+- Maintain the strong profitability of the Home category.
+- Review March's lower gross margin compared with other months.
 
-## Main Deliverables
-- SWYNEX_Sales_Margin_Analysis.xlsx
-- Validation_Results.csv
-- Business_Findings_Report.md
-- SWYNEX_Sales_Margin_Analysis.ipynb
+## Assumptions and Limitations
+- Returned transactions are excluded from net sales and cost calculations.
+- Valid returned transactions are included in the return-rate calculation.
+- The analysis covers January to May 2026.
+- The dataset is simulated and findings should be interpreted within that context.
 
-## Final KPIs
-- Transactions: 483
-- Returned Transactions: 39
-- Net Sales: 699,180.00
-- Total Cost: 454,517.12
-- Gross Profit: 244,662.88
-- Gross Margin: 34.99%
-- Return Rate: 8.07%
+## Author
+**Dharshini S**  
+MCA Graduate | Aspiring Data Analyst
+
+**Project:** SWYNEX Technologies – Data Analyst Internship
